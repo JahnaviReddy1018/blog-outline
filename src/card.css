@@ -1,0 +1,26 @@
+ .card{
+    border : 2px solid white;
+    border-radius :  10px;
+    padding : 20px;
+    margin : 10px;
+    text-align : center;
+    max-width : 250px;
+    box-shadow : 3px 3px 3px grey;
+
+ }
+ .card-img{
+    max-width : 60%;
+    height : auto;
+    border-radius : 10px;
+    margin-bottom : 15px;
+    background-color : grey;
+
+ }
+ .card-title{
+    font-style : italic;
+    color : rgb(38, 70, 62);
+ }
+ .card-text {
+    font-style : italic;
+    color : rgb(98, 17, 106);
+ }
